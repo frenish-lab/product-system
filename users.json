@@ -1,0 +1,11 @@
+[
+    {
+        "name": "nirmit",
+        "email": "n@gmail.com",
+        "password": "nirmit123",
+        "address": "merriot hotel",
+        "phone_no": 9123456789,
+        "role": "user",
+        "orders": 1
+    }
+]
